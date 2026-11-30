@@ -22,7 +22,7 @@ I have been conducting research in the *[Computer Network Lab](https://comnet.km
 ### Featured Work
 
 1. **S. Lee**, M. Essaid, and H. Ju, "Broadcast Mechanisms in Peer-to-Peer Overlay Networks: A Survey and Taxonomy," in *IEEE Access*, vol. 14, pp. 135286-135316, Sep. 2026, [doi: 10.1109/ACCESS.2026.3729237](https://doi.org/10.1109/ACCESS.2026.3729237).
-2. **S. Lee**, and H. Ju, "Predicting GossipSub Overlay Topology from Degree-Control Parameters," in *Applied Sciences*, vol. 16, no. 23, Nov. 2026, [doi: 10.3390/app162311886](https://doi.org/10.3390/app162311886).
+2. **S. Lee**, and H. Ju, "Predicting GossipSub Overlay Topology from Degree-Control Parameters," in *Applied Sciences*, vol. 16, no. 23, Nov. 2026, [doi: 10.3390/APP162311886](https://doi.org/10.3390/APP162311886).
 3. **S. Lee**, J. Lee, S. Kim, H. Kim, and H. Ju, "A Node Triple-Based Structural Analysis of Duplicate Message Reception in P2P Broadcast Networks," *2026 IEEE International Conference on Blockchain and Cryptocurrency (ICBC)*, Brisbane, Australia, Jun. 2026, [doi: 10.1109/ICBC67748.2026.11575499](https://doi.org/10.1109/ICBC67748.2026.11575499).
 
 
