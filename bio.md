@@ -3,6 +3,10 @@
 I am a graduate student and engineer working on P2P networks, blockchain systems, and large-scale distributed experimentation.
 My interests include GossipSub/libp2p analysis, network graph metrics, container-based testbed design and research.
 
+> Sungwook Lee received the B.S. degree in computer engineering from Keimyung University, Daegu, South Korea, in 2025.
+> His research focuses on peer-to-peer overlay networks, blockchain systems, and distributed network architectures.
+> His current research interests include broadcast and gossip mechanisms, topology-aware analysis, and the performance evaluation of large-scale peer-to-peer networks.
+
 ## Research & Domain
 
 - **P2P Networks Analysis(using Graph Theory, Topology, Churn, Broadcast Metrics)**
@@ -21,9 +25,9 @@ I have been conducting research in the *[Computer Network Lab](https://comnet.km
 
 ### Featured Work
 
-1. **S. Lee**, M. Essaid, and H. Ju, "Broadcast Mechanisms in Peer-to-Peer Overlay Networks: A Survey and Taxonomy," in *IEEE Access*, vol. 14, pp. 135286-135316, Sep. 2026, [doi: 10.1109/ACCESS.2026.3729237](https://doi.org/10.1109/ACCESS.2026.3729237).
-2. **S. Lee**, and H. Ju, "Predicting GossipSub Overlay Topology from Degree-Control Parameters," in *Applied Sciences*, vol. 16, no. 23, Nov. 2026, [doi: 10.3390/APP162311886](https://doi.org/10.3390/APP162311886).
-3. **S. Lee**, J. Lee, S. Kim, H. Kim, and H. Ju, "A Node Triple-Based Structural Analysis of Duplicate Message Reception in P2P Broadcast Networks," *2026 IEEE International Conference on Blockchain and Cryptocurrency (ICBC)*, Brisbane, Australia, Jun. 2026, [doi: 10.1109/ICBC67748.2026.11575499](https://doi.org/10.1109/ICBC67748.2026.11575499).
+1. **S. Lee**, M. Essaid, and H. Ju, "Broadcast Mechanisms in Peer-to-Peer Overlay Networks: A Survey and Taxonomy," in *IEEE Access*, vol. 14, pp. 135286-135316, Sep. 2026, [doi: 10.1109/access.2026.3729237](https://doi.org/10.1109/access.2026.3729237).
+2. **S. Lee**, and H. Ju, "Predicting GossipSub Overlay Topology from Degree-Control Parameters," in *Applied Sciences*, vol. 16, no. 23, Nov. 2026, [doi: 10.3390/app162311886](https://doi.org/10.3390/app162311886).
+3. **S. Lee**, J. Lee, S. Kim, H. Kim, and H. Ju, "A Node Triple-Based Structural Analysis of Duplicate Message Reception in P2P Broadcast Networks," *2026 IEEE International Conference on Blockchain and Cryptocurrency (ICBC)*, Brisbane, Australia, Jun. 2026, [doi: 10.1109/icbc67748.2026.11575499](https://doi.org/10.1109/icbc67748.2026.11575499).
 
 
 *More of my work can be found on my [Google Scholar](https://scholar.google.com/citations?user=8WGxFisAAAAJ) and [ORCID](https://orcid.org/0009-0002-5796-6474) profiles.*
