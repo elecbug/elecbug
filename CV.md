@@ -2,7 +2,21 @@
 
 I have been conducting research in the *[Computer Network Laboratory](https://comnet.kmu.ac.kr)* at *[Keimyung University](https://www.kmu.ac.kr)* since Apr. 2023.
 
-[GitHub](https://github.com/elecbug) · [Google Scholar](https://scholar.google.com/citations?user=8WGxFisAAAAJ) · [ORCID](https://orcid.org/0009-0002-5796-6474) · [K-P2PLab](https://github.com/k-p2p-lab)
+<a href="https://github.com/elecbug">
+  <img src="https://cdn.simpleicons.org/github/181717/ffffff" height="10" alt="GitHub"> GitHub
+</a>&nbsp;&nbsp;
+<a href="https://scholar.google.com/citations?user=8WGxFisAAAAJ">
+  <img src="https://cdn.simpleicons.org/googlescholar/4285F4" height="10" alt="Google Scholar">
+  Google Scholar
+</a>&nbsp;&nbsp;
+<a href="https://orcid.org/0009-0002-5796-6474">
+  <img src="https://cdn.simpleicons.org/orcid/A6CE39" height="10" alt="ORCID">
+  ORCID
+</a>&nbsp;&nbsp;
+<a href="https://github.com/k-p2p-lab">
+  <img src="https://github.com/k-p2p-lab.png" height="10"alt="K-P2PLab">
+  K-P2PLab
+</a>
 
 > ## Biography
 >
