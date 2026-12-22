@@ -9,9 +9,9 @@
 
 ---
 
-## Bio
+## CV
 
-For more details, please visit my [Bio page](./bio.md).
+For more details, please visit my [CV page](./CV.md).
 
 ---
 
