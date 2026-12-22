@@ -6,17 +6,17 @@ I have been conducting research in the *[Computer Network Laboratory](https://co
 
 > ## Biography
 >
-> Sungwook Lee received the B.S. degree in computer engineering from Keimyung University, Daegu, Republic of Korea, in 2025.
-> His research focuses on peer-to-peer overlay networks, blockchain systems, and distributed network architectures.
-> His current research interests include broadcast and gossip mechanisms, topology-aware analysis, and the performance evaluation of large-scale peer-to-peer networks.
+> Sungwook Lee received the B.S. degree in computer engineering from Keimyung University, Daegu, Republic of Korea, in 2025, where he is currently pursuing the M.S. degree in computer engineering.
+> His research focuses on peer-to-peer overlay networks, blockchain systems, and distributed network architectures. His current research interests include broadcast and gossip mechanisms, topology-aware analysis, and the experimental evaluation of large-scale peer-to-peer networks.
 
 ## Research Interests
 
-I study message propagation in peer-to-peer (P2P) networks, particularly the overlay networks used by blockchain systems. My central question is how broadcast protocols can reduce duplicate traffic without delaying delivery or reaching fewer peers.
+My research focuses on understanding, modeling, and improving the structural and dynamic properties of peer-to-peer (P2P) networks, with particular emphasis on blockchain communication networks.
 
-- **P2P Overlay Dynamics** - How peer churn and degree control shape network topology and the paths messages follow.
-- **Broadcast Protocol Design** - How forwarding decisions in gossip-based protocols affect the trade-offs among redundancy, latency, and reachability.
-- **Experimental Distributed Systems** - How to reproduce network conditions at scale and relate graph structure to measured protocol behavior using libp2p, GossipSub, and container-based testbeds.
+- **P2P Network Topology**. Graph-theoretic analysis, topology formation, degree distribution, and structural modeling.
+- **Network Dynamics**. Peer churn, overlay maintenance, and temporal evolution of network structures.
+- **Broadcast Protocols**. Gossip-based dissemination, redundant message reduction, propagation latency, and reachability.
+- **Experimental Distributed Systems**. Large-scale testbed design, reproducible experimentation, and empirical performance evaluation.
 
 ## Education
 
@@ -39,9 +39,9 @@ I developed K-P2PLab to study how changes in network topology affect broadcast p
 
 ## Selected Publications
 
-1. **S. Lee**, M. Essaid, and H. Ju, "Broadcast Mechanisms in Peer-to-Peer Overlay Networks: A Survey and Taxonomy," in *IEEE Access*, vol. 14, pp. 135286-135316, Sep. 2026, [doi: 10.1109/access.2026.3729237](https://doi.org/10.1109/access.2026.3729237).
-2. **S. Lee**, and H. Ju, "Predicting GossipSub Overlay Topology from Degree-Control Parameters," in *Applied Sciences*, vol. 16, no. 23, Nov. 2026, [doi: 10.3390/app162311886](https://doi.org/10.3390/app162311886).
-3. **S. Lee**, J. Lee, S. Kim, H. Kim, and H. Ju, "A Node Triple-Based Structural Analysis of Duplicate Message Reception in P2P Broadcast Networks," *2026 IEEE International Conference on Blockchain and Cryptocurrency (ICBC)*, Brisbane, Australia, Jun. 2026, [doi: 10.1109/icbc67748.2026.11575499](https://doi.org/10.1109/icbc67748.2026.11575499).
+1. **S. Lee**, M. Essaid and H. Ju, "Broadcast Mechanisms in Peer-to-Peer Overlay Networks: A Survey and Taxonomy," in *IEEE Access*, vol. 14, pp. 135286-135316, Sep. 2026, [doi: 10.1109/access.2026.3729237](https://doi.org/10.1109/access.2026.3729237).
+2. **S. Lee** and H. Ju, "Predicting GossipSub Overlay Topology from Degree-Control Parameters," in *Applied Sciences*, vol. 16, no. 23, Art. no. 11886, Nov. 2026, [doi: 10.3390/app162311886](https://doi.org/10.3390/app162311886).
+3. **S. Lee**, J. Lee, S. Kim, H. Kim and H. Ju, "A Node Triple-Based Structural Analysis of Duplicate Message Reception in P2P Broadcast Networks," *2026 IEEE International Conference on Blockchain and Cryptocurrency (ICBC)*, Brisbane, Australia, Jun. 2026, [doi: 10.1109/icbc67748.2026.11575499](https://doi.org/10.1109/icbc67748.2026.11575499).
 
 *More of my work can be found on my [Google Scholar](https://scholar.google.com/citations?user=8WGxFisAAAAJ) and [ORCID](https://orcid.org/0009-0002-5796-6474) profiles.*
 
