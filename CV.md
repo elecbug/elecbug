@@ -2,23 +2,10 @@
 
 I have been conducting research in the [Computer Network Laboratory](https://comnet.kmu.ac.kr) at [Keimyung University](https://www.kmu.ac.kr) since Apr. 2023.
 
-<div style="display: flex; gap: 8px;">
-<a href="https://github.com/elecbug" style="background-color: #F0F0F0; color: #000000; border-radius: 4px; padding: 2px 4px; text-decoration: none; align-items: center; display: inline-flex;">
-  <img src="https://cdn.simpleicons.org/github/181717/000000" height="15" alt="GitHub"> &nbsp;GitHub
-</a>
-<a href="https://scholar.google.com/citations?user=8WGxFisAAAAJ" style="background-color: #94b4e9; color: #000000; border-radius: 4px; padding: 2px 4px; text-decoration: none; align-items: center; display: inline-flex;">
-  <img src="https://cdn.simpleicons.org/googlescholar/4285F4" height="15" alt="Google Scholar">
-  &nbsp;Google Scholar
-</a>
-<a href="https://orcid.org/0009-0002-5796-6474" style="background-color: #e0f1af; color: #000000; border-radius: 4px; padding: 2px 4px; text-decoration: none; align-items: center; display: inline-flex;">
-  <img src="https://cdn.simpleicons.org/orcid/A6CE39" height="15" alt="ORCID">
-  &nbsp;ORCID
-</a>
-<a href="https://github.com/k-p2p-lab" style="background-color: #94d5f1; color: #000000; border-radius: 4px; padding: 2px 4px; text-decoration: none; align-items: center; display: inline-flex;">
-  <img src="https://github.com/k-p2p-lab/kpl-v3/wiki/images/logo-transparent.png" height="15"alt="K-P2PLab">
-  &nbsp;K-P2PLab
-</a>
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-f0f0f0?style=flat&logo=github&logoColor=181717)](https://github.com/elecbug)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-a4c4f9?style=flat&logo=googlescholar&logoColor=4285F4)](https://scholar.google.com/citations?user=8WGxFisAAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-e0f1af?style=flat&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0002-5796-6474)
+[![K-P2PLab](https://img.shields.io/badge/K--P2PLab-94d5f1?style=flat&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA9ElEQVQ4y6WTMQ7CMAxFXyIWFiR2VG6AcgBWFoaWiYWFE3ADQNCLsLB0IhwBsSJVHAExg9QDBBaomrYJlfAUOfa3/7ctGJ3a/GHS%2B3s/Trkfp76Qljd5sJkDcF1DL0yaAXwr9sKEdBUBEESJ5XdSKAdJoZFCW74SpWoH38Cb3n%2BqzyzgEoC0qpeTpdCWFjUgbhEBjFmg4ozreucS0T9GFWeky44r%2BTdAunpalLwA5hVVAqXQBJMhatvNed8OZ4xZ1HTw6ufPIJrloACPyzinoeIMFWdVEYPJ0JpGcXzFScG46BK1x%2BTa/xoxhfcaHevbHKCBvQHraGi5EpfQOQAAAABJRU5ErkJggg==)](https://github.com/k-p2p-lab)
 
 > ## Biography
 >
