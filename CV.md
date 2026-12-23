@@ -1,22 +1,24 @@
 # Curriculum Vitae
 
-I have been conducting research in the *[Computer Network Laboratory](https://comnet.kmu.ac.kr)* at *[Keimyung University](https://www.kmu.ac.kr)* since Apr. 2023.
+I have been conducting research in the [Computer Network Laboratory](https://comnet.kmu.ac.kr) at [Keimyung University](https://www.kmu.ac.kr) since Apr. 2023.
 
-<a href="https://github.com/elecbug">
-  <img src="https://cdn.simpleicons.org/github/181717/ffffff" height="15" alt="GitHub"> GitHub
-</a>&nbsp;&nbsp;
-<a href="https://scholar.google.com/citations?user=8WGxFisAAAAJ">
-  <img src="https://cdn.simpleicons.org/googlescholar/4285F4" height="15" alt="Google Scholar">
-  Google Scholar
-</a>&nbsp;&nbsp;
-<a href="https://orcid.org/0009-0002-5796-6474">
-  <img src="https://cdn.simpleicons.org/orcid/A6CE39" height="15" alt="ORCID">
-  ORCID
-</a>&nbsp;&nbsp;
-<a href="https://github.com/k-p2p-lab">
-  <img src="https://github.com/k-p2p-lab.png" height="15"alt="K-P2PLab">
-  K-P2PLab
+<div style="display: flex; gap: 8px;">
+<a href="https://github.com/elecbug" style="background-color: #F0F0F0; color: #000000; border-radius: 4px; padding: 2px 4px; text-decoration: none; align-items: center; display: inline-flex;">
+  <img src="https://cdn.simpleicons.org/github/181717/000000" height="15" alt="GitHub"> &nbsp;GitHub
 </a>
+<a href="https://scholar.google.com/citations?user=8WGxFisAAAAJ" style="background-color: #94b4e9; color: #000000; border-radius: 4px; padding: 2px 4px; text-decoration: none; align-items: center; display: inline-flex;">
+  <img src="https://cdn.simpleicons.org/googlescholar/4285F4" height="15" alt="Google Scholar">
+  &nbsp;Google Scholar
+</a>
+<a href="https://orcid.org/0009-0002-5796-6474" style="background-color: #e0f1af; color: #000000; border-radius: 4px; padding: 2px 4px; text-decoration: none; align-items: center; display: inline-flex;">
+  <img src="https://cdn.simpleicons.org/orcid/A6CE39" height="15" alt="ORCID">
+  &nbsp;ORCID
+</a>
+<a href="https://github.com/k-p2p-lab" style="background-color: #94d5f1; color: #000000; border-radius: 4px; padding: 2px 4px; text-decoration: none; align-items: center; display: inline-flex;">
+  <img src="https://github.com/k-p2p-lab/kpl-v3/wiki/images/logo-transparent.png" height="15"alt="K-P2PLab">
+  &nbsp;K-P2PLab
+</a>
+</div>
 
 > ## Biography
 >
@@ -27,10 +29,10 @@ I have been conducting research in the *[Computer Network Laboratory](https://co
 
 My research focuses on understanding, modeling, and improving the structural and dynamic properties of peer-to-peer (P2P) networks, with particular emphasis on blockchain communication networks.
 
-- **P2P Network Topology**. Graph-theoretic analysis, topology formation, degree distribution, and structural modeling.
-- **Network Dynamics**. Peer churn, overlay maintenance, and temporal evolution of network structures.
-- **Broadcast Protocols**. Gossip-based dissemination, redundant message reduction, propagation latency, and reachability.
-- **Experimental Distributed Systems**. Large-scale testbed design, reproducible experimentation, and empirical performance evaluation.
+- **P2P Network Topology.** Graph-theoretic analysis, topology formation, degree distribution, and structural modeling.
+- **Network Dynamics.** Peer churn, overlay maintenance, and temporal evolution of network structures.
+- **Broadcast Protocols.** Gossip-based dissemination, redundant message reduction, propagation latency, and reachability.
+- **Experimental Distributed Systems.** Large-scale testbed design, reproducible experimentation, and empirical performance evaluation.
 
 ## Education
 
@@ -49,7 +51,7 @@ I developed K-P2PLab to study how changes in network topology affect broadcast p
 - **Protocol evaluation.** Varied GossipSub mesh parameters and message sizes to compare delivery latency, reachability, and duplicate traffic.
 - **Topology analysis.** Collected overlay snapshots and message traces to compare graph distances with the paths messages took to reach peers.
 
-**Technologies** · Go, libp2p, Kademlia, GossipSub, Docker Swarm, Python, NetworkX
+**Technologies.** Go, libp2p, Kademlia, GossipSub, Docker Swarm, Python, NetworkX
 
 ## Selected Publications
 
