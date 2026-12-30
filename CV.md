@@ -25,6 +25,7 @@ My research focuses on understanding, modeling, and improving the structural and
 
 Dept. of Computer Engineering, [Keimyung University](https://www.kmu.ac.kr), Daegu, Republic of Korea
 
+- *Expected* **Ph.D. student**, at Mar. 2027 
 - **M.S.**, Mar. 2025 - Present · *Expected graduation* in Feb. 2027.
 - **B.S.**, Mar. 2021 - Feb. 2025.
 
