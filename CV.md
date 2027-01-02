@@ -29,7 +29,7 @@ Dept. of Computer Engineering, [Keimyung University](https://www.kmu.ac.kr), Dae
 - **M.S.**, Mar. 2025 - Present · *Expected graduation* in Feb. 2027.
 - **B.S.**, Mar. 2021 - Feb. 2025.
 
-## K-P2PLab Project [(Source)](https://github.com/k-p2p-lab/kpl-v3)/[(Docs)](https://k-p2p-lab.github.io/docs)
+## K-P2PLab Project [Source](https://github.com/k-p2p-lab/kpl-v3)/[Docs](https://k-p2p-lab.github.io/docs)
 
 **An Elastic, Centrally Orchestrated Multi-Host P2P Testbed with Per-Peer Container Isolation**
 
